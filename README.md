@@ -25,7 +25,7 @@ This repository models a $32 \times 4$ Leaky Integrate-and-Fire (LIF) spiking cr
 | **440 K (167°C)** | 62.7% | 88.3% | **89.8%** | 19.70 pJ |
 | **460 K (187°C)** | **75.6%** | 54.8% | 55.7% | 22.49 pJ |
 
-*Note: Inference energy (`pJ/inference`) is evaluated on the $\text{Mn}_3\text{SnN}$ crossbar under Arrhenius thermal leakage conditions; in the extended `smni_spintronic_sim.py` script, per-temperature energy columns are printed directly for both `Raw AFM-SNN` and `SMNI`.*
+Note: Inference energy (pJ/inference) is evaluated on the Mn₃SnN crossbar under Arrhenius thermal leakage conditions.
 
 ### Key Takeaways & Physical Limitations
 - **Material-Driven Crosstalk Immunity:** Eliminating stray magnetic fields via $\text{Mn}_3\text{SnN}$ provides the primary accuracy advantage (`+14%` to `+31%` over `FM-MRAM-SNN`) across room-to-elevated temperatures ($300\text{ K} - 420\text{ K}$).
